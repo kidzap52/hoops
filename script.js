@@ -1092,7 +1092,7 @@ document.head.appendChild(Object.assign(document.createElement('style'),{textCon
 @keyframes vpop{0%,10%{transform:scale(0)}20%{transform:scale(1.4)}28%,86%{transform:scale(1)}100%{transform:scale(0)}}
 #qon{list-style:none;margin:0;padding:0;max-height:140px;overflow:auto;display:flex;flex-direction:column;gap:4px}#qon li{background:#0d0d12;border-radius:8px;padding:8px 12px;font-size:14px;text-align:left}#qon li.me{border:1px solid #ff7a2a66;color:#ffb27a}`}));
 // ===== ADDITIONS: paste at the very bottom of script.js =====
-(function(){
+(function(){try{
 const X={streak:0,fire:false,mute:(function(){try{return localStorage.getItem('hoops.mute')==='1'}catch(e){return false}})(),last:null,nt:0,i:0,ac:null,lf:null,fd:0,rf:0};
 // ---------- synthesized sound (no files needed). M = mute ----------
 function ac(){if(X.ac===null){try{X.ac=new(window.AudioContext||window.webkitAudioContext)()}catch(e){X.ac=0}}if(X.ac&&X.ac.state==='suspended')X.ac.resume();return X.ac}
@@ -1156,4 +1156,5 @@ function tick(dt){if(!ready||!ball||!P[0]||!P[1])return;if(!X.i)init2();const p=
     g.beginPath();g.arc(mx(H.x),mz(H.z),R3/15*124,0,Math.PI);g.stroke();g.fillStyle='#ff7a2a';g.fillRect(mx(H.x)-6,mz(H.z)-2,12,4);
     P.forEach((q,i)=>{g.fillStyle=hexc(q.col);g.beginPath();g.arc(mx(q.x),mz(q.z),i?5:6,0,6.3);g.fill();if(!i){g.strokeStyle='#fff';g.lineWidth=2;g.stroke()}});
     g.fillStyle='#ffb070';g.beginPath();g.arc(mx(b.x),mz(b.z),3,0,6.3);g.fill()}}
+}catch(e){console.warn('54 Hoops additions failed to load (game still works):',e)}
 })();
