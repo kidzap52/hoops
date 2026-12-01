@@ -96,3 +96,15 @@ button.ghost:hover{background:#ffffff10}
 @keyframes xp{0%{opacity:0;transform:translate(-50%,0) scale(.3)}25%{opacity:1;transform:translate(-50%,-30px) scale(1.2)}100%{opacity:0;transform:translate(-50%,-120px) scale(1)}}
 #xstk{position:absolute;left:22px;top:70px;font:400 26px 'Bebas Neue',sans-serif;letter-spacing:3px;color:#ffd23a;background:#000a;padding:4px 14px;border-radius:999px;display:none}#xstk.fire{color:#fff;background:linear-gradient(90deg,#ff3a00,#ff9a00);box-shadow:0 0 18px #ff6a00;animation:xf .5s infinite alternate}@keyframes xf{to{transform:scale(1.07)}}
 #xrad{position:absolute;right:16px;bottom:16px;width:132px;height:132px;border-radius:10px;opacity:.92}
+
+/* ---------- Players directory ---------- */
+.plcard{width:min(95vw,680px)}
+#pladm{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}#pladm input{flex:1 1 220px}#pladm button{flex:0 0 auto;padding:8px 14px;font-size:13px}
+#pl .row{align-items:center}#pl .row input{flex:1}#pl .seg{flex:0 0 150px}
+#plist{display:flex;flex-direction:column;gap:6px;max-height:48vh;overflow:auto;text-align:left}
+.plr{background:#0d0d12;border:1px solid #ffffff14;border-radius:10px}.plh{display:flex;align-items:center;gap:10px;padding:8px 12px}
+.pav{width:34px;height:34px;border-radius:50%;background:#2a2144 center/cover;display:flex;align-items:center;justify-content:center;font:700 15px system-ui;font-style:normal;flex:0 0 34px}
+.pln{flex:1;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pln:hover{color:#ff7a2a}
+.plh em{font-style:normal;color:#99a;font-size:12px;white-space:nowrap}.plh>button{flex:0 0 auto;padding:4px 10px;font-size:14px}
+.pla{display:flex;flex-wrap:wrap;gap:6px;padding:8px 12px 12px;border-top:1px solid #ffffff14}.pla button{flex:0 0 auto;padding:6px 10px;font-size:12px}
+.pla select,.pla input{padding:6px 8px;border-radius:8px;background:#16161d;color:#fff;border:1px solid #ffffff22;font-size:12px;max-width:130px}
